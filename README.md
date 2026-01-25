@@ -77,8 +77,8 @@ Before running this project, make sure you have the following installed:
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd project
+   git clone https://github.com/preetham711/eccentro.git
+   cd eccentro
    ```
 
 2. **Install dependencies**
