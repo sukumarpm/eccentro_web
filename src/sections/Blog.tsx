@@ -3,14 +3,14 @@ import BlogCard from '../components/BlogCard';
 export default function Blog() {
   const posts = [
     {
-      title: 'Introducing Eccentro 2.0',
+      title: 'Introducing eccentro 2.0',
       description: 'Discover new features including enhanced community groups, improved search, and seamless vendor connections.',
       date: 'Jan 20, 2026',
       category: 'Product Update'
     },
     {
       title: 'Building Community in the Gulf',
-      description: 'How thousands of Indians are using Eccentro to stay connected and support each other abroad.',
+      description: 'How thousands of Indians are using eccentro to stay connected and support each other abroad.',
       date: 'Jan 15, 2026',
       category: 'Community'
     },

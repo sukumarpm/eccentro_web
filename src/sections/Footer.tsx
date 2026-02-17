@@ -1,4 +1,4 @@
-import { Facebook, Twitter, Instagram, Linkedin, Mail } from 'lucide-react';
+import { Facebook, Instagram, Linkedin, Mail, Twitter } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -11,7 +11,7 @@ export default function Footer() {
       linkedin: 'https://linkedin.com/company/eccentro',
       email: 'mailto:eccentro.app@gmail.com'
     };
-    
+
     if (platform === 'email') {
       window.location.href = urls[platform as keyof typeof urls];
     } else {
@@ -34,9 +34,9 @@ export default function Footer() {
           {/* Brand Section - Better Alignment */}
           <div className="sm:col-span-2 lg:col-span-1 space-y-4">
             <div className="flex items-center gap-3">
-              <img 
-                src="/images/Frame 1597886312.png" 
-                alt="Eccentro Logo" 
+              <img
+                src="/images/Frame 1597886312.png"
+                alt="eccentro Logo"
                 className="w-8 h-8 sm:w-10 sm:h-10 object-contain"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
@@ -47,12 +47,12 @@ export default function Footer() {
                   }
                 }}
               />
-              <span className="text-xl sm:text-2xl font-bold bg-gradient-to-r from-white via-gray-100 to-white bg-clip-text text-transparent">Eccentro</span>
+              <span className="text-xl sm:text-2xl font-bold bg-gradient-to-r from-white via-gray-100 to-white bg-clip-text text-transparent">eccentro</span>
             </div>
             <p className="text-gray-400 leading-relaxed text-sm sm:text-base max-w-xs">
               Connecting Indians across the world through community, services, and shared experiences.
             </p>
-            
+
             {/* Social Icons - Moved to brand section for better mobile layout */}
             <div className="flex items-center gap-3 pt-2">
               {[
@@ -62,7 +62,7 @@ export default function Footer() {
                 { platform: 'linkedin', icon: Linkedin, label: 'LinkedIn' },
                 { platform: 'email', icon: Mail, label: 'Email' }
               ].map(({ platform, icon: Icon, label }) => (
-                <button 
+                <button
                   key={platform}
                   onClick={() => handleSocialClick(platform)}
                   className="w-10 h-10 bg-white/5 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-blue-600/20 transition-all duration-300 hover:scale-110 border border-white/10 touch-target group"
@@ -79,32 +79,32 @@ export default function Footer() {
             <h3 className="text-base font-semibold text-white mb-4">Features</h3>
             <ul className="space-y-3">
               <li>
-                <button 
-                  onClick={() => scrollToSection('features')} 
+                <button
+                  onClick={() => scrollToSection('features')}
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block w-full"
                 >
                   Community Groups
                 </button>
               </li>
               <li>
-                <button 
-                  onClick={() => scrollToSection('features')} 
+                <button
+                  onClick={() => scrollToSection('features')}
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block w-full"
                 >
                   Cloud Kitchen
                 </button>
               </li>
               <li>
-                <button 
-                  onClick={() => scrollToSection('features')} 
+                <button
+                  onClick={() => scrollToSection('features')}
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block w-full"
                 >
                   Local Services
                 </button>
               </li>
               <li>
-                <button 
-                  onClick={() => scrollToSection('features')} 
+                <button
+                  onClick={() => scrollToSection('features')}
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block w-full"
                 >
                   Business Platform
@@ -118,32 +118,32 @@ export default function Footer() {
             <h3 className="text-base font-semibold text-white mb-4">Company</h3>
             <ul className="space-y-3">
               <li>
-                <button 
-                  onClick={() => scrollToSection('hero')} 
+                <button
+                  onClick={() => scrollToSection('hero')}
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block w-full"
                 >
                   About Us
                 </button>
               </li>
               <li>
-                <button 
-                  onClick={() => scrollToSection('global-community')} 
+                <button
+                  onClick={() => scrollToSection('global-community')}
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block w-full"
                 >
                   Community
                 </button>
               </li>
               <li>
-                <a 
-                  href="/careers" 
+                <a
+                  href="/careers"
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block"
                 >
                   Careers
                 </a>
               </li>
               <li>
-                <a 
-                  href="/contact" 
+                <a
+                  href="/contact"
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block"
                 >
                   Contact
@@ -157,32 +157,32 @@ export default function Footer() {
             <h3 className="text-base font-semibold text-white mb-4">Legal</h3>
             <ul className="space-y-3">
               <li>
-                <a 
-                  href="/privacy" 
+                <a
+                  href="/privacy"
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block"
                 >
                   Privacy Policy
                 </a>
               </li>
               <li>
-                <a 
-                  href="/terms" 
+                <a
+                  href="/terms"
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block"
                 >
                   Terms of Service
                 </a>
               </li>
               <li>
-                <a 
-                  href="/cookies" 
+                <a
+                  href="/cookies"
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block"
                 >
                   Cookie Policy
                 </a>
               </li>
               <li>
-                <a 
-                  href="/support" 
+                <a
+                  href="/support"
                   className="text-gray-400 hover:text-blue-400 transition-colors text-sm text-left block"
                 >
                   Support
@@ -196,7 +196,7 @@ export default function Footer() {
         <div className="border-t border-gray-800 pt-8">
           <div className="text-center">
             <p className="text-gray-400 text-sm">
-              © {currentYear} Eccentro. All rights reserved. Made with ❤️ for Indians worldwide.
+              © {currentYear} eccentro. All rights reserved. Made with ❤️ for Indians worldwide.
             </p>
           </div>
         </div>

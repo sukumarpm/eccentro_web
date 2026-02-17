@@ -1,4 +1,4 @@
-import { Heart, Globe } from 'lucide-react';
+import { Globe, Heart } from 'lucide-react';
 import { useScrollAnimation, useStaggeredAnimation } from '../hooks/useScrollAnimation';
 
 export default function GlobalConnection() {
@@ -33,11 +33,10 @@ export default function GlobalConnection() {
       <div className="relative container-responsive text-center">
         <div className="space-y-8 xs:space-y-12">
           {/* Header - Clean Design with Animation */}
-          <div 
+          <div
             ref={headerRef}
-            className={`space-y-6 transition-all duration-1000 ${
-              headerVisible ? 'animate-fade-in-up' : 'opacity-0 translate-y-8'
-            }`}
+            className={`space-y-6 transition-all duration-1000 ${headerVisible ? 'animate-fade-in-up' : 'opacity-0 translate-y-8'
+              }`}
           >
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
               <Globe className="w-4 h-4 text-white" />
@@ -52,12 +51,12 @@ export default function GlobalConnection() {
             </h2>
 
             <p className="text-base xs:text-lg sm:text-xl text-white/80 max-w-2xl mx-auto leading-relaxed">
-              From Dubai to Toronto, Indians everywhere are building connections and supporting each other through Eccentro.
+              From Dubai to Toronto, Indians everywhere are building connections and supporting each other through eccentro.
             </p>
           </div>
 
           {/* Global Stats - Simple Clean Cards with Animation */}
-          <div 
+          <div
             ref={statsRef}
             className="grid grid-cols-2 lg:grid-cols-4 gap-3 xs:gap-4 sm:gap-6 max-w-5xl mx-auto"
           >
@@ -69,11 +68,10 @@ export default function GlobalConnection() {
             ].map((stat, i) => (
               <div
                 key={i}
-                className={`bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl xs:rounded-2xl p-4 xs:p-5 sm:p-6 hover:bg-white/10 hover:border-white/20 transition-all duration-300 group ${
-                  statsVisible[i] ? 'animate-scale-in' : 'opacity-0 scale-90'
-                }`}
-                style={{ 
-                  transitionDelay: statsVisible[i] ? `${i * 150}ms` : '0ms' 
+                className={`bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl xs:rounded-2xl p-4 xs:p-5 sm:p-6 hover:bg-white/10 hover:border-white/20 transition-all duration-300 group ${statsVisible[i] ? 'animate-scale-in' : 'opacity-0 scale-90'
+                  }`}
+                style={{
+                  transitionDelay: statsVisible[i] ? `${i * 150}ms` : '0ms'
                 }}
               >
                 <div className="text-center space-y-1 xs:space-y-2">
@@ -85,11 +83,10 @@ export default function GlobalConnection() {
           </div>
 
           {/* Community Avatars - Clean Design with Animation */}
-          <div 
+          <div
             ref={communityRef}
-            className={`flex flex-col sm:flex-row justify-center items-center gap-6 xs:gap-8 transition-all duration-1000 ${
-              communityVisible ? 'animate-fade-in-up' : 'opacity-0 translate-y-8'
-            }`}
+            className={`flex flex-col sm:flex-row justify-center items-center gap-6 xs:gap-8 transition-all duration-1000 ${communityVisible ? 'animate-fade-in-up' : 'opacity-0 translate-y-8'
+              }`}
           >
             <div className="flex -space-x-2 xs:-space-x-3">
               {[
@@ -120,7 +117,7 @@ export default function GlobalConnection() {
                         'https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=100&h=100&fit=crop&crop=face',
                         'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&h=100&fit=crop&crop=face'
                       ];
-                      
+
                       if (!target.dataset.retried) {
                         target.dataset.retried = 'true';
                         target.src = backupImages[i];
@@ -151,7 +148,7 @@ export default function GlobalConnection() {
                 +144K
               </div>
             </div>
-            
+
             <div className="text-white/90 text-center sm:text-left">
               <div className="text-xl xs:text-2xl font-bold">150,000+ Indians</div>
               <div className="text-white/70 text-sm xs:text-base">Connected Worldwide</div>

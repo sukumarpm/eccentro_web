@@ -1,4 +1,4 @@
-import { Download, Users, Search, ShoppingCart, TrendingUp } from 'lucide-react';
+import { Download, Search, ShoppingCart, TrendingUp, Users } from 'lucide-react';
 
 export default function HowItWorks() {
   const steps = [
@@ -44,13 +44,13 @@ export default function HowItWorks() {
             <TrendingUp className="w-4 h-4 text-blue-600" />
             <span className="text-sm font-medium text-blue-600">Simple Process</span>
           </div>
-          
+
           <h2 className="text-3xl xs:text-4xl sm:text-5xl md:text-6xl font-bold text-gray-900 mb-6">
             How It Works
           </h2>
-          
+
           <p className="text-base xs:text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
-            Get started with Eccentro in five simple steps and join thousands of Indians worldwide
+            Get started with eccentro in five simple steps and join thousands of Indians worldwide
           </p>
         </div>
 
@@ -96,7 +96,7 @@ export default function HowItWorks() {
         <div className="text-center mt-16 xs:mt-20 sm:mt-24">
           <p className="text-gray-600 mb-4">Ready to get started?</p>
           <div className="inline-flex items-center gap-2 text-blue-600 font-medium hover:text-blue-700 transition-colors cursor-pointer">
-            <span>Download Eccentro now</span>
+            <span>Download eccentro now</span>
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>

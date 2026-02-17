@@ -1,4 +1,4 @@
-import { Smartphone, Apple, Star } from 'lucide-react';
+import { Apple, Smartphone, Star } from 'lucide-react';
 
 export default function Download() {
   const handleAppStoreClick = () => {
@@ -33,15 +33,15 @@ export default function Download() {
             <h2 className="text-3xl xs:text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight">
               Ready to Connect?
             </h2>
-            
+
             <p className="text-base xs:text-lg sm:text-xl text-gray-300 max-w-xl mx-auto px-4 xs:px-0">
-              Join thousands of Indians worldwide. Download Eccentro and discover your community.
+              Join thousands of Indians worldwide. Download eccentro and discover your community.
             </p>
           </div>
 
           {/* App Store Buttons - Fully Responsive */}
           <div className="flex flex-col xs:flex-row gap-3 xs:gap-4 justify-center items-center max-w-sm xs:max-w-none mx-auto">
-            <button 
+            <button
               onClick={handleAppStoreClick}
               className="flex items-center gap-2 xs:gap-3 bg-white text-gray-900 px-4 xs:px-5 sm:px-6 py-2.5 xs:py-3 sm:py-3.5 rounded-lg xs:rounded-xl hover:bg-gray-100 transition-all duration-300 hover:scale-105 shadow-lg w-full xs:w-auto touch-target"
             >
@@ -52,7 +52,7 @@ export default function Download() {
               </div>
             </button>
 
-            <button 
+            <button
               onClick={handlePlayStoreClick}
               className="flex items-center gap-2 xs:gap-3 bg-white text-gray-900 px-4 xs:px-5 sm:px-6 py-2.5 xs:py-3 sm:py-3.5 rounded-lg xs:rounded-xl hover:bg-gray-100 transition-all duration-300 hover:scale-105 shadow-lg w-full xs:w-auto touch-target"
             >

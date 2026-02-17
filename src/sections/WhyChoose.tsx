@@ -1,11 +1,11 @@
-import { Shield, Globe2, Zap } from 'lucide-react';
+import { Globe2, Shield, Zap } from 'lucide-react';
 
 export default function WhyChoose() {
   const reasons = [
     {
       icon: Shield,
       title: 'Trusted Community',
-      description: 'Join thousands of verified Indians who trust Eccentro for their daily needs and authentic connections'
+      description: 'Join thousands of verified Indians who trust eccentro for their daily needs and authentic connections'
     },
     {
       icon: Globe2,
@@ -34,13 +34,13 @@ export default function WhyChoose() {
             <Shield className="w-4 h-4 text-blue-600" />
             <span className="text-sm font-medium text-blue-600">Why Choose Us</span>
           </div>
-          
+
           <h2 className="text-3xl xs:text-4xl sm:text-5xl md:text-6xl font-bold text-gray-900 mb-6">
-            Why Choose <span className="bg-gradient-to-r from-blue-600 to-blue-700 bg-clip-text text-transparent">Eccentro</span>
+            Why Choose <span className="bg-gradient-to-r from-blue-600 to-blue-700 bg-clip-text text-transparent">eccentro</span>
           </h2>
-          
+
           <p className="text-base xs:text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
-            Discover what makes Eccentro the trusted choice for Indians worldwide
+            Discover what makes eccentro the trusted choice for Indians worldwide
           </p>
         </div>
 
@@ -56,11 +56,11 @@ export default function WhyChoose() {
                 <div className="w-20 h-20 bg-gradient-to-br from-blue-600 to-blue-700 rounded-3xl flex items-center justify-center mx-auto shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
                   <reason.icon className="w-10 h-10 text-white" />
                 </div>
-                
+
                 {/* Background Glow */}
                 <div className="absolute inset-0 w-20 h-20 bg-blue-600/20 rounded-3xl blur-xl mx-auto opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>
-              
+
               <div className="space-y-4">
                 <h3 className="text-xl xs:text-2xl font-bold text-gray-900">
                   {reason.title}

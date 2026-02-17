@@ -31,11 +31,10 @@ export default function AppOverview() {
       <div className="container-responsive relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Content - Clean Layout with Animation */}
-          <div 
+          <div
             ref={contentRef}
-            className={`space-y-8 xs:space-y-10 transition-all duration-1000 ${
-              contentVisible ? 'animate-slide-in-left' : 'opacity-0 -translate-x-8'
-            }`}
+            className={`space-y-8 xs:space-y-10 transition-all duration-1000 ${contentVisible ? 'animate-slide-in-left' : 'opacity-0 -translate-x-8'
+              }`}
           >
             <div className="space-y-6">
               <h2 className="text-3xl xs:text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight">
@@ -44,20 +43,20 @@ export default function AppOverview() {
                   Creating Home
                 </span>
               </h2>
-              
+
               <div className="space-y-4 text-base xs:text-lg sm:text-xl text-gray-300 leading-relaxed">
                 <p>
-                  Every journey begins with a single step. For millions of Indians living abroad, 
+                  Every journey begins with a single step. For millions of Indians living abroad,
                   that step often feels like a leap into the unknown.
                 </p>
-                
+
                 <p>
-                  <strong className="text-white">We understand that feeling.</strong> The longing for familiar flavors, 
+                  <strong className="text-white">We understand that feeling.</strong> The longing for familiar flavors,
                   trusted connections, and the warmth of community that feels like home.
                 </p>
-                
+
                 <p>
-                  Eccentro isn't just an app—it's your digital neighborhood where culture thrives, 
+                  eccentro isn't just an app—it's your digital neighborhood where culture thrives,
                   connections flourish, and every interaction brings you closer to home.
                 </p>
               </div>
@@ -97,11 +96,10 @@ export default function AppOverview() {
           </div>
 
           {/* Visual - Clean Design with Animation */}
-          <div 
+          <div
             ref={imageRef}
-            className={`relative transition-all duration-1000 ${
-              imageVisible ? 'animate-slide-in-right' : 'opacity-0 translate-x-8'
-            }`}
+            className={`relative transition-all duration-1000 ${imageVisible ? 'animate-slide-in-right' : 'opacity-0 translate-x-8'
+              }`}
           >
             <div className="relative">
               <ImageWithFallback
@@ -115,7 +113,7 @@ export default function AppOverview() {
               <div className="absolute -top-4 -right-4 w-16 h-16 bg-white/10 backdrop-blur-md rounded-2xl shadow-lg flex items-center justify-center animate-float-gentle border border-white/20">
                 <Home className="w-8 h-8 text-blue-400" />
               </div>
-              
+
               <div className="absolute -bottom-4 -left-4 w-14 h-14 bg-white/10 backdrop-blur-md rounded-2xl shadow-lg flex items-center justify-center animate-float-gentle border border-white/20" style={{ animationDelay: '1s' }}>
                 <Utensils className="w-7 h-7 text-cyan-400" />
               </div>

@@ -1,5 +1,5 @@
-import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import Button from './Button';
 
 export default function Navigation() {
@@ -31,14 +31,13 @@ export default function Navigation() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        isScrolled
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${isScrolled
           ? 'bg-black/90 backdrop-blur-xl shadow-2xl border-b border-white/10'
           : 'bg-transparent'
-      }`}
+        }`}
       style={{
         backdropFilter: isScrolled ? 'blur(20px) saturate(180%)' : 'none',
-        background: isScrolled 
+        background: isScrolled
           ? 'linear-gradient(135deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.95) 50%, rgba(0,0,0,0.85) 100%)'
           : 'transparent'
       }}
@@ -48,23 +47,21 @@ export default function Navigation() {
         {isScrolled && (
           <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent"></div>
         )}
-        
-        <div className={`flex items-center justify-between relative z-10 transition-all duration-500 ${
-          isScrolled ? 'h-16' : 'h-20'
-        }`}>
+
+        <div className={`flex items-center justify-between relative z-10 transition-all duration-500 ${isScrolled ? 'h-16' : 'h-20'
+          }`}>
           {/* Logo - Standard Size Reduction */}
-          <div 
+          <div
             className="flex items-center gap-3 cursor-pointer touch-target"
             onClick={() => scrollToSection('hero')}
           >
-            <img 
-              src="/images/Frame 1597886312.png" 
-              alt="Eccentro Logo" 
-              className={`object-contain transition-all duration-500 ${
-                isScrolled 
-                  ? 'w-8 h-8' 
+            <img
+              src="/images/Frame 1597886312.png"
+              alt="eccentro Logo"
+              className={`object-contain transition-all duration-500 ${isScrolled
+                  ? 'w-8 h-8'
                   : 'w-10 h-10'
-              }`}
+                }`}
               onError={(e) => {
                 const target = e.target as HTMLImageElement;
                 target.style.display = 'none';
@@ -75,9 +72,8 @@ export default function Navigation() {
                 }
               }}
             />
-            <span className={`font-bold transition-all duration-500 bg-gradient-to-r from-white to-gray-100 bg-clip-text text-transparent ${
-              isScrolled ? 'text-xl' : 'text-2xl'
-            }`}>Eccentro</span>
+            <span className={`font-bold transition-all duration-500 bg-gradient-to-r from-white to-gray-100 bg-clip-text text-transparent ${isScrolled ? 'text-xl' : 'text-2xl'
+              }`}>eccentro</span>
           </div>
 
           {/* Desktop Navigation - Standard Sizing */}
@@ -89,22 +85,20 @@ export default function Navigation() {
                 className="font-medium text-base transition-all duration-300 relative group touch-target text-white/90 hover:text-white"
               >
                 {item.label}
-                <span className={`absolute -bottom-1 left-0 w-0 h-0.5 transition-all duration-200 group-hover:w-full ${
-                  isScrolled ? 'bg-blue-400' : 'bg-white'
-                }`}></span>
+                <span className={`absolute -bottom-1 left-0 w-0 h-0.5 transition-all duration-200 group-hover:w-full ${isScrolled ? 'bg-blue-400' : 'bg-white'
+                  }`}></span>
               </button>
             ))}
           </div>
 
           {/* Desktop CTA - Standard Button Size */}
           <div className="hidden md:block">
-            <Button 
-              variant="primary" 
-              className={`transition-all duration-500 px-6 py-3 text-base min-h-[48px] ${
-                isScrolled 
-                  ? 'bg-gradient-to-r from-blue-600 to-cyan-600 text-white hover:from-blue-700 hover:to-cyan-700 shadow-lg' 
+            <Button
+              variant="primary"
+              className={`transition-all duration-500 px-6 py-3 text-base min-h-[48px] ${isScrolled
+                  ? 'bg-gradient-to-r from-blue-600 to-cyan-600 text-white hover:from-blue-700 hover:to-cyan-700 shadow-lg'
                   : 'bg-white/10 backdrop-blur-md text-white border border-white/20 hover:bg-white/20'
-              }`}
+                }`}
               onClick={() => scrollToSection('download')}
             >
               Download App
@@ -113,11 +107,10 @@ export default function Navigation() {
 
           {/* Mobile Menu Button - Standard Touch Target */}
           <button
-            className={`md:hidden touch-target transition-all duration-500 rounded-lg p-2 ${
-              isScrolled 
-                ? 'text-white/90 hover:text-blue-400 hover:bg-white/10' 
+            className={`md:hidden touch-target transition-all duration-500 rounded-lg p-2 ${isScrolled
+                ? 'text-white/90 hover:text-blue-400 hover:bg-white/10'
                 : 'text-white/90 hover:text-white hover:bg-white/10'
-            }`}
+              }`}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle mobile menu"
           >
@@ -131,7 +124,7 @@ export default function Navigation() {
 
         {/* Mobile Menu - Improved Color Gradient */}
         {isMobileMenuOpen && (
-          <div 
+          <div
             className="md:hidden border-t border-white/10 py-3 xs:py-4 sm:py-6 animate-fade-in-up"
             style={{
               background: 'linear-gradient(135deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.95) 50%, rgba(0,0,0,0.9) 100%)',
@@ -149,8 +142,8 @@ export default function Navigation() {
                 </button>
               ))}
               <div className="px-4 xs:px-6 pt-2 xs:pt-3">
-                <Button 
-                  variant="primary" 
+                <Button
+                  variant="primary"
                   className="w-full px-4 xs:px-6 py-3 xs:py-4 text-sm xs:text-base bg-gradient-to-r from-blue-600 to-cyan-600 text-white hover:from-blue-700 hover:to-cyan-700 min-h-[44px] shadow-lg"
                   onClick={() => scrollToSection('download')}
                 >

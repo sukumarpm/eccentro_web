@@ -1,6 +1,6 @@
-# Eccentro - Connecting Indians Living Abroad
+# eccentro - Connecting Indians Living Abroad
 
-A modern, responsive website for Eccentro, the platform that connects Indians worldwide through community, services, and shared experiences.
+A modern, responsive website for eccentro, the platform that connects Indians worldwide through community, services, and shared experiences.
 
 ## 🌟 Features
 
@@ -317,7 +317,7 @@ const { containerRef, visibleItems } = useStaggeredAnimation(5, 200);
 
 ## 📄 License
 
-This project is proprietary software for Eccentro. All rights reserved.
+This project is proprietary software for eccentro. All rights reserved.
 
 ## 🤝 Contributing
 
