@@ -1,0 +1,14 @@
+[
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.example.indolink",
+            "sha256_cert_fingerprints": [
+                "24:1D:BE:CE:C0:C3:C5:51:A7:68:DF:B6:29:B6:23:AA:9E:C4:1F:9B:D2:F6:30:F9:7E:D6:2A:3B:26:D7:B2:D8"
+            ]
+        }
+    }
+]

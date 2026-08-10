@@ -63,8 +63,8 @@ export const imageUrls = {
     'https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=600&h=800&fit=crop&crop=center'
   ],
   local: [
-    '/images/Frame 1597886312.png',
-    '/images/logo.png'
+    '/images/eccentro-hero.png',
+    '/logo.png'
   ]
 };
 
@@ -76,6 +76,6 @@ export const preloadAllImages = () => {
     ...imageUrls.backgrounds,
     ...imageUrls.local
   ];
-  
+
   preloadImages(allUrls);
 };

@@ -1,38 +1,40 @@
-import { useEffect } from 'react';
+import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';
 import Navigation from './components/Navigation';
 import ScrollToTop from './components/ScrollToTop';
-import Hero from './sections/Hero';
 import AppOverview from './sections/AppOverview';
-import Features from './sections/Features';
-import GroceryFeature from './sections/GroceryFeature';
-import GlobalConnection from './sections/GlobalConnection';
 import Download from './sections/Download';
+import Features from './sections/Features';
 import Footer from './sections/Footer';
-import { preloadAllImages } from './utils/imagePreloader';
+import GlobalConnection from './sections/GlobalConnection';
+import GroceryFeature from './sections/GroceryFeature';
+import Hero from './sections/Hero';
+import PaymentCancelled from './sections/PaymentCancelled';
+import PaymentSuccess from './sections/PaymentSuccess';
 
 function App() {
-  // Preload all images on app start
-  useEffect(() => {
-    preloadAllImages();
-  }, []);
-
   return (
-    <div className="min-h-screen bg-black">
-      <Navigation />
-      
-      {/* Hero Section */}
-      <Hero />
-      
-      {/* Main Content Sections - Seamless Flow */}
-      <AppOverview />
-      <Features />
-      <GroceryFeature />
-      <GlobalConnection />
-      <Download />
-      <Footer />
-      
-      <ScrollToTop />
-    </div>
+    <Router>
+      <Routes>
+        {/* Your Main Landing Page */}
+        <Route path="/" element={
+          <div className="min-h-screen bg-black">
+            <Navigation />
+            <Hero />
+            <AppOverview />
+            <Features />
+            <GroceryFeature />
+            <GlobalConnection />
+            <Download />
+            <Footer />
+            <ScrollToTop />
+          </div>
+        } />
+
+        {/* Payment Result Pages */}
+        <Route path="/payment-success" element={<PaymentSuccess />} />
+        <Route path="/payment-cancelled" element={<PaymentCancelled />} />
+      </Routes>
+    </Router>
   );
 }
 
